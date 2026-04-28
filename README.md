@@ -2,19 +2,12 @@
 
 ## Overview
 
-This repository contains code for training and evaluating models for political polarization detection using **Supervised Fine-Tuning (SFT)** and **Direct Preference Optimization (DPO)** on the [SemEval-2026 Polar Shared Task](https://semeval.github.io/SemEval2026/tasks/task12-polar).
-
-**Key Results:**
-- Best Model: Mistral Nemo (12B) with DPO
-- Macro F1: 0.816
-- Accuracy: 0.826
+This repository contains code for training and evaluating models for political polarization detection using **Supervised Fine-Tuning (SFT)** and **Direct Preference Optimization (DPO)** on the [SemEval-2026 Polar Shared Task](https://polar-semeval.github.io/).
 
 ## Installation
 
 ### Requirements
 - Python 3.12+
-- GPU with 24GB+ VRAM (for training)
-- ~50 MB disk space
 
 ### Setup
 
@@ -183,23 +176,6 @@ See the paper for:
 - Error analysis
 - Comparison with baselines
 
-## Citation
-
-If you use this code, please cite the paper:
-
-```bibtex
-@inproceedings{...,
-  title={Detecting Political Polarization via Direct Preference Optimization},
-  author={...},
-  booktitle={SemEval-2026},
-  year={2026}
-}
-```
-
 ## License
 
 MIT License - See LICENSE file for details.
-
-## Contact
-
-[Contact information]
