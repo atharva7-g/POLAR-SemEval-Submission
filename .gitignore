@@ -1,0 +1,32 @@
+# Generated outputs and predictions
+predictions/
+data/
+*.log
+nohup.out
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+*.ipynb
+.aider.*
+.vscode/
+.idea/
+.DS_Store
+
+# Project-specific
+Trial_Data.csv
+uv.lock
+.python-version
+*.swp
+*~
